@@ -1,0 +1,374 @@
+.course-management-card {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+  transition: all 0.3s ease !important;
+  border: none !important;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-management-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.course-management-card .MuiCardContent-root {
+  flex-grow: 1;
+  padding: 1.5rem !important;
+}
+
+.course-management-card .MuiCardActions-root {
+  padding: 1.5rem !important;
+  padding-top: 0 !important;
+  margin-top: auto;
+}
+
+.course-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.course-tags .MuiChip-root {
+  border-radius: 20px !important;
+  font-weight: 500 !important;
+  font-size: 0.75rem !important;
+}
+
+.course-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+  padding: 0.5rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.course-stats-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.curriculum-preview {
+  margin-top: 1rem;
+}
+
+.curriculum-preview .MuiAccordion-root {
+  box-shadow: none !important;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px !important;
+}
+
+.curriculum-preview .MuiAccordionSummary-root {
+  min-height: 40px !important;
+  padding: 0 1rem !important;
+}
+
+.curriculum-preview .MuiAccordionDetails-root {
+  padding: 0 !important;
+}
+
+.curriculum-list {
+  padding: 0 !important;
+}
+
+.curriculum-list .MuiListItem-root {
+  padding: 0.5rem 1rem !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.curriculum-list .MuiListItem-root:last-child {
+  border-bottom: none;
+}
+
+.curriculum-list .MuiListItemIcon-root {
+  min-width: 32px !important;
+}
+
+.course-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.course-actions .MuiButton-root {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.course-actions .MuiButton-root:hover {
+  transform: translateY(-2px);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.empty-state .MuiSvgIcon-root {
+  font-size: 5rem !important;
+  color: #ccc !important;
+  margin-bottom: 2rem !important;
+}
+
+.empty-state h5 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.empty-state p {
+  color: #666;
+  max-width: 400px;
+  margin: 0 auto 2rem auto;
+  line-height: 1.6;
+}
+
+.dialog-title {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white !important;
+  padding: 1.5rem 2rem !important;
+}
+
+.dialog-content {
+  padding: 2rem !important;
+}
+
+.dialog-actions {
+  padding: 1rem 2rem 2rem 2rem !important;
+}
+
+.form-field {
+  margin-bottom: 1.5rem !important;
+}
+
+.form-field .MuiOutlinedInput-root {
+  border-radius: 10px !important;
+}
+
+.form-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #667eea !important;
+}
+
+.form-field .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #667eea !important;
+}
+
+.form-field .MuiInputLabel-root.Mui-focused {
+  color: #667eea !important;
+}
+
+.upload-area {
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  border-color: #667eea;
+  background-color: rgba(102, 126, 234, 0.05);
+}
+
+.upload-area.drag-over {
+  border-color: #667eea;
+  background-color: rgba(102, 126, 234, 0.1);
+}
+
+.upload-icon {
+  font-size: 3rem !important;
+  color: #ccc !important;
+  margin-bottom: 1rem !important;
+}
+
+.file-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.file-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.create-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border-radius: 12px !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.create-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4) !important;
+}
+
+.page-header {
+  margin-bottom: 3rem;
+}
+
+.page-header h1 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.loading-progress {
+  width: 300px !important;
+  margin-bottom: 1rem !important;
+  height: 6px !important;
+  border-radius: 3px !important;
+}
+
+.loading-progress .MuiLinearProgress-bar {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  border-radius: 3px !important;
+}
+
+.alert-container {
+  border-radius: 12px !important;
+  margin-bottom: 2rem !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+.status-chip {
+  font-weight: 600 !important;
+  border-radius: 20px !important;
+}
+
+.rating-display {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #ff9800;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .course-management-card .MuiCardContent-root {
+    padding: 1rem !important;
+  }
+  
+  .course-management-card .MuiCardActions-root {
+    padding: 1rem !important;
+    padding-top: 0 !important;
+  }
+  
+  .course-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .course-actions > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .course-actions .MuiButton-root {
+    flex: 1;
+    min-width: auto;
+  }
+  
+  .page-header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .page-header p {
+    font-size: 1rem;
+  }
+  
+  .dialog-content {
+    padding: 1rem !important;
+  }
+  
+  .dialog-actions {
+    padding: 1rem !important;
+  }
+  
+  .empty-state {
+    padding: 2rem 1rem;
+  }
+  
+  .empty-state .MuiSvgIcon-root {
+    font-size: 4rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-management-card .MuiCardContent-root {
+    padding: 0.75rem !important;
+  }
+  
+  .course-tags .MuiChip-root {
+    font-size: 0.7rem !important;
+  }
+  
+  .course-stats {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .course-stats-item {
+    font-size: 0.8rem;
+  }
+  
+  .curriculum-preview .MuiAccordionSummary-root {
+    padding: 0 0.5rem !important;
+  }
+  
+  .curriculum-list .MuiListItem-root {
+    padding: 0.5rem !important;
+  }
+  
+  .create-button {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}

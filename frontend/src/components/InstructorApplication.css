@@ -1,0 +1,388 @@
+.instructor-application {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem 0;
+}
+
+.benefit-card {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+  transition: all 0.3s ease !important;
+  border: none !important;
+  overflow: hidden;
+  height: 100%;
+}
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.benefit-card .MuiCardContent-root {
+  padding: 2rem !important;
+}
+
+.application-card {
+  border-radius: 20px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important;
+  border: none !important;
+  overflow: hidden;
+}
+
+.application-card .MuiCardContent-root {
+  padding: 3rem !important;
+}
+
+.stepper-container {
+  margin: 2rem 0;
+}
+
+.stepper-container .MuiStep-root {
+  padding: 0 1rem;
+}
+
+.stepper-container .MuiStepLabel-root {
+  flex-direction: column;
+}
+
+.stepper-container .MuiStepIcon-root {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.stepper-container .MuiStepIcon-root.Mui-active {
+  color: #667eea;
+}
+
+.stepper-container .MuiStepIcon-root.Mui-completed {
+  color: #4caf50;
+}
+
+.form-section {
+  margin: 2rem 0;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.form-field {
+  margin-bottom: 1.5rem !important;
+}
+
+.form-field .MuiOutlinedInput-root {
+  border-radius: 12px !important;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-field .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #667eea !important;
+}
+
+.form-field .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #667eea !important;
+}
+
+.form-field .MuiInputLabel-root.Mui-focused {
+  color: #667eea !important;
+}
+
+.form-field .MuiInputLabel-root {
+  font-weight: 600;
+}
+
+.review-section {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 2rem 0;
+  backdrop-filter: blur(10px);
+}
+
+.review-item {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.review-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.review-label {
+  font-weight: 600 !important;
+  color: #666 !important;
+  font-size: 0.9rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.review-value {
+  color: #333 !important;
+  line-height: 1.6 !important;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid rgba(102, 126, 234, 0.1);
+}
+
+.navigation-buttons .MuiButton-root {
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  padding: 0.75rem 2rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.navigation-buttons .MuiButton-contained {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3) !important;
+}
+
+.navigation-buttons .MuiButton-contained:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4) !important;
+}
+
+.navigation-buttons .MuiButton-outlined {
+  border-color: #667eea !important;
+  color: #667eea !important;
+}
+
+.navigation-buttons .MuiButton-outlined:hover {
+  background-color: rgba(102, 126, 234, 0.05) !important;
+  transform: translateY(-2px);
+}
+
+.success-container {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.success-icon {
+  font-size: 5rem !important;
+  color: #4caf50 !important;
+  margin-bottom: 2rem !important;
+}
+
+.success-title {
+  font-weight: 700 !important;
+  margin-bottom: 2rem !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.success-description {
+  color: #666 !important;
+  line-height: 1.8 !important;
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+}
+
+.requirements-card {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+  border: none !important;
+  margin-top: 2rem;
+}
+
+.requirements-card .MuiCardContent-root {
+  padding: 2rem !important;
+}
+
+.requirements-list {
+  padding: 0 !important;
+}
+
+.requirements-list .MuiListItem-root {
+  padding: 1rem 0 !important;
+  align-items: flex-start;
+}
+
+.requirements-list .MuiListItemIcon-root {
+  margin-top: 0.5rem;
+  min-width: 40px;
+}
+
+.requirements-list .MuiListItemText-primary {
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+.requirements-list .MuiListItemText-secondary {
+  color: #666 !important;
+  line-height: 1.6 !important;
+  margin-top: 0.5rem;
+}
+
+.requirements-list .MuiDivider-root {
+  margin: 0.5rem 0;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.page-header h1 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.benefits-grid {
+  margin-bottom: 4rem;
+}
+
+.benefit-icon {
+  font-size: 3rem !important;
+  margin-bottom: 1rem !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.benefit-title {
+  font-weight: 700 !important;
+  margin-bottom: 1rem !important;
+  color: #333;
+}
+
+.benefit-description {
+  color: #666 !important;
+  line-height: 1.6 !important;
+}
+
+.alert-container {
+  border-radius: 12px !important;
+  margin-bottom: 2rem !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .instructor-application {
+    padding: 1rem 0;
+  }
+  
+  .application-card .MuiCardContent-root {
+    padding: 2rem !important;
+  }
+  
+  .benefit-card .MuiCardContent-root {
+    padding: 1.5rem !important;
+  }
+  
+  .form-section {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+  }
+  
+  .review-section {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+  }
+  
+  .navigation-buttons {
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  .navigation-buttons .MuiButton-root {
+    width: 100%;
+  }
+  
+  .stepper-container .MuiStep-root {
+    padding: 0 0.5rem;
+  }
+  
+  .stepper-container .MuiStepLabel-label {
+    font-size: 0.8rem;
+  }
+  
+  .success-container {
+    padding: 2rem 1rem;
+  }
+  
+  .success-icon {
+    font-size: 4rem !important;
+  }
+  
+  .requirements-card .MuiCardContent-root {
+    padding: 1.5rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .page-header p {
+    font-size: 1rem;
+  }
+  
+  .application-card .MuiCardContent-root {
+    padding: 1.5rem !important;
+  }
+  
+  .benefit-card .MuiCardContent-root {
+    padding: 1rem !important;
+  }
+  
+  .benefit-icon {
+    font-size: 2.5rem !important;
+  }
+  
+  .form-section {
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+  
+  .review-section {
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+  
+  .stepper-container .MuiStepIcon-root {
+    font-size: 1.5rem;
+  }
+  
+  .stepper-container .MuiStepLabel-label {
+    font-size: 0.7rem;
+  }
+  
+  .success-container {
+    padding: 1.5rem 0.5rem;
+  }
+  
+  .success-icon {
+    font-size: 3rem !important;
+  }
+  
+  .navigation-buttons .MuiButton-root {
+    padding: 0.75rem 1.5rem !important;
+  }
+}
