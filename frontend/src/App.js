@@ -10,6 +10,9 @@ import InstructorDashboard from './components/InstructorDashboard';
 import InstructorApplication from './components/InstructorApplication';
 import ProtectedRoute from './components/ProtectedRoute';
 import RoleBasedRoute from './components/RoleBasedRoute';
+import CourseList from './components/CourseList'; // Import CourseList
+import CourseDetail from './components/CourseDetail'; // Import CourseDetail
+import Profile from './components/Profile'; // Import Profile
 import './App.css';
 import './index.css'; // Import index.css
 
@@ -21,6 +24,16 @@ function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
+          <Route path="/courses" element={<CourseList />} />  {/* Add CourseList route */}
+          <Route path="/course/:courseId" element={<CourseDetail />} />  {/* Add CourseDetail route */}
+          <Route
+            path="/profile"
+            element={
+              <ProtectedRoute>
+                <Profile />
+              </ProtectedRoute>
+            }
+          />
           <Route
             path="/dashboard"
             element={

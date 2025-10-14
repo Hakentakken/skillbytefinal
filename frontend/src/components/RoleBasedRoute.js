@@ -29,6 +29,7 @@ const RoleBasedRoute = () => {
   } else if (profile?.role === 'instructor') {
     return <Navigate to="/instructor" replace />;
   } else {
+    // Default to student dashboard for regular users
     return <Navigate to="/student" replace />;
   }
 };
