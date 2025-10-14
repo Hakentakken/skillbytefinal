@@ -59,9 +59,6 @@ const LandingPage = () => {
                             <Link to="/signup" className="btn btn-primary-blue btn-large">
                                 Start My 30-Day Sprint
                             </Link>
-                            <Link to="/" className="btn btn-outline-white btn-large">
-                                Learn More
-                            </Link>
                         </div>
                     </div>
                     <div className="hero-image">
@@ -115,6 +112,111 @@ const LandingPage = () => {
                     </div>
                 </div>
             </section>
+
+      {/* Features Section */}
+      <section className="features">
+        <div className="features-content">
+          <h2 className="section-title">What Makes SkillByte Different</h2>
+          <div className="features-grid">
+            <div className="feature-card">
+              <div className="feature-icon">⚡</div>
+              <h3>30-Day Sprints</h3>
+              <p>Short, intense programs designed to build one job-ready skill fast.</p>
+            </div>
+            <div className="feature-card">
+              <div className="feature-icon">🧭</div>
+              <h3>Structured Roadmaps</h3>
+              <p>No more tutorial hell. Day-by-day learning paths with checkpoints.</p>
+            </div>
+            <div className="feature-card">
+              <div className="feature-icon">🧪</div>
+              <h3>Hands-on Projects</h3>
+              <p>Build portfolio-ready projects that recruiters actually want to see.</p>
+            </div>
+            <div className="feature-card">
+              <div className="feature-icon">🎯</div>
+              <h3>Outcome Focused</h3>
+              <p>Daily milestones, weekly reviews, and a clear “Day-31” plan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Popular Categories */}
+      <section className="categories">
+        <div className="categories-content">
+          <h2 className="section-title">Popular Categories</h2>
+          <div className="categories-grid">
+            <div className="category-card">
+              <div className="category-icon">💻</div>
+              <h3>Web Development</h3>
+              <p>React, Node.js, APIs, Deployment</p>
+            </div>
+            <div className="category-card">
+              <div className="category-icon">📊</div>
+              <h3>Data Science</h3>
+              <p>Python, ML, Analytics, Visualization</p>
+            </div>
+            <div className="category-card">
+              <div className="category-icon">🎨</div>
+              <h3>Design</h3>
+              <p>UI/UX, Wireframing, Prototyping</p>
+            </div>
+            <div className="category-card">
+              <div className="category-icon">✍️</div>
+              <h3>Marketing</h3>
+              <p>Copywriting, Funnels, Growth</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Platform Stats */}
+      <section className="stats">
+        <div className="stats-content">
+          <div className="stat-card">
+            <div className="stat-number">10k+</div>
+            <div className="stat-label">Learners</div>
+          </div>
+          <div className="stat-card">
+            <div className="stat-number">120+</div>
+            <div className="stat-label">Projects Built</div>
+          </div>
+          <div className="stat-card">
+            <div className="stat-number">95%</div>
+            <div className="stat-label">Completion Rate</div>
+          </div>
+          <div className="stat-card">
+            <div className="stat-number">30 Days</div>
+            <div className="stat-label">To Job-Ready</div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="faq">
+        <div className="faq-content">
+          <h2 className="section-title">Frequently Asked Questions</h2>
+          <div className="faq-grid">
+            <div className="faq-item">
+              <h4>How do the 30-day sprints work?</h4>
+              <p>You get a day-by-day plan, weekly checkpoints, and a final project to ship on Day 30.</p>
+            </div>
+            <div className="faq-item">
+              <h4>Are there beginner-friendly tracks?</h4>
+              <p>Yes. We have beginner, intermediate, and advanced paths across all categories.</p>
+            </div>
+            <div className="faq-item">
+              <h4>Do I get access to materials after the sprint?</h4>
+              <p>Absolutely. You keep lifetime access to course PDFs, projects, and updates.</p>
+            </div>
+            <div className="faq-item">
+              <h4>Can I learn at my own pace?</h4>
+              <p>Yes. The sprint is designed for momentum, but you can take it asynchronously.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
             {/* CTA Section */}
             <section className="cta-section">

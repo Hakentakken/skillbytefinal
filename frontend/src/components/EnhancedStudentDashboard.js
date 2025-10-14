@@ -483,6 +483,51 @@ const EnhancedStudentDashboard = () => {
         </CardContent>
       </Card>
 
+      {/* Student Details */}
+      <Grid container spacing={3} sx={{ mb: 4 }}>
+        <Grid item xs={12} md={6}>
+          <Card>
+            <CardContent>
+              <Typography variant="h6" gutterBottom>
+                Student Details
+              </Typography>
+              <Grid container spacing={2}>
+                <Grid item xs={12} sm={6}>
+                  <Typography variant="body2" color="text.secondary">Name</Typography>
+                  <Typography variant="body1" fontWeight="bold">{profile?.full_name || '—'}</Typography>
+                </Grid>
+                <Grid item xs={12} sm={6}>
+                  <Typography variant="body2" color="text.secondary">Email</Typography>
+                  <Typography variant="body1" fontWeight="bold">{user?.email}</Typography>
+                </Grid>
+                <Grid item xs={12} sm={6}>
+                  <Typography variant="body2" color="text.secondary">Role</Typography>
+                  <Typography variant="body1" fontWeight="bold">Student</Typography>
+                </Grid>
+                <Grid item xs={12} sm={6}>
+                  <Typography variant="body2" color="text.secondary">Member Since</Typography>
+                  <Typography variant="body1" fontWeight="bold">{new Date(user?.created_at || Date.now()).toLocaleDateString()}</Typography>
+                </Grid>
+              </Grid>
+            </CardContent>
+          </Card>
+        </Grid>
+        <Grid item xs={12} md={6}>
+          <Card>
+            <CardContent>
+              <Typography variant="h6" gutterBottom>
+                Quick Actions
+              </Typography>
+              <Box display="flex" gap={2} flexWrap="wrap">
+                <Button variant="contained" startIcon={<CourseIcon />} onClick={() => setActiveTab('courses')}>Browse Courses</Button>
+                <Button variant="outlined" startIcon={<AssignmentIcon />}>View Assignments</Button>
+                <Button variant="outlined" startIcon={<ProgressIcon />}>Track Progress</Button>
+              </Box>
+            </CardContent>
+          </Card>
+        </Grid>
+      </Grid>
+
       {/* Announcements */}
       {announcements.length > 0 && (
         <Card sx={{ mb: 4 }}>

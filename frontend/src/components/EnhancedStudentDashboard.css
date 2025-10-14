@@ -52,6 +52,7 @@
 .bookmark-button {
   backdrop-filter: blur(10px);
   transition: all 0.2s ease !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
 }
 
 .bookmark-button:hover {
